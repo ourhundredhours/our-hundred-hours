@@ -1,0 +1,40 @@
+backend:
+  name: github
+  repo: ourhundredhours/our-hundred-hours
+  branch: main
+  base_url: https://our-hundred-hours-oauth.ourhundredhours.workers.dev
+  auth_endpoint: auth
+
+media_folder: "static/images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "blog"
+    label: "Blog"
+    folder: "content/blog"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - label: "Title"
+        name: "title"
+        widget: "string"
+
+      - label: "Description"
+        name: "description"
+        widget: "text"
+
+      - label: "Date"
+        name: "date"
+        widget: "datetime"
+
+      - label: "Tags"
+        name: "tags"
+        widget: "list"
+
+      - label: "Categories"
+        name: "categories"
+        widget: "list"
+
+      - label: "Body"
+        name: "body"
+        widget: "markdown"
