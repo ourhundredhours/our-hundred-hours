@@ -1,0 +1,62 @@
+{{ define "main" }}
+
+<section class="page-header">
+
+    <div class="container">
+
+        <p class="page-label">
+            ARTICLES
+        </p>
+
+        <h1>
+            Latest Learning
+        </h1>
+
+        <p>
+            Notes, ideas, experiments, and things I am learning.
+        </p>
+
+    </div>
+
+</section>
+
+
+<section class="article-list">
+
+    <div class="container">
+
+        {{ range .Pages }}
+
+            <article class="article-card">
+
+                <p class="article-date">
+                    {{ .Date.Format "January 2, 2006" }}
+                </p>
+
+                <h2>
+                    <a href="{{ .RelPermalink }}">
+                        {{ .Title }}
+                    </a>
+                </h2>
+
+                {{ with .Description }}
+
+                    <p>
+                        {{ . }}
+                    </p>
+
+                {{ end }}
+
+                <a href="{{ .RelPermalink }}">
+                    Read Article →
+                </a>
+
+            </article>
+
+        {{ end }}
+
+    </div>
+
+</section>
+
+{{ end }}

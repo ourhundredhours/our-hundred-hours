@@ -1,0 +1,71 @@
+{{ define "main" }}
+
+<article class="article">
+
+    <div class="container">
+
+        <header class="article-header">
+
+            <div class="article-meta">
+
+    <span>
+        Published {{ .Date.Format "January 2, 2006" }}
+    </span>
+
+    <span aria-hidden="true">&nbsp;·&nbsp;</span>
+
+    <span>
+        {{ .ReadingTime }} min read
+    </span>
+
+    {{ if ne .Date .Lastmod }}
+
+        <span aria-hidden="true">·</span>
+
+        <span>
+            Updated {{ .Lastmod.Format "January 2, 2006" }}
+        </span>
+
+    {{ end }}
+
+</div>
+
+            <h1>
+                {{ .Title }}
+            </h1>
+
+            {{ with .Description }}
+                <p class="article-description">
+                    {{ . }}
+                </p>
+            {{ end }}
+
+            {{ with .Params.tags }}
+
+    <div class="article-tags">
+
+        {{ range . }}
+
+            <a href="/tags/{{ . | urlize }}/">
+                {{ . }}
+            </a>
+
+        {{ end }}
+
+    </div>
+
+{{ end }}
+
+        </header>
+
+        <div class="article-content">
+
+            {{ .Content }}
+
+        </div>
+
+    </div>
+
+</article>
+
+{{ end }}

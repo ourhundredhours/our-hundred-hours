@@ -1,0 +1,8 @@
+baseURL = 'https://ourhundredhours.com/'
+locale = 'en-us'
+title = 'Our Hundred Hours'
+enableRobotsTXT = true
+
+[taxonomies]
+tag = "tags"
+category = "categories"
