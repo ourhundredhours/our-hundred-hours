@@ -1,6 +1,6 @@
 ---
 title: "Zero To One: Notes On Startups, Or How To Build The Future"
-description: 我的阅读笔记
+description: 《从0到1：开启商业与未来的秘密》阅读笔记
 date: 2026-08-01T00:00:00.000+08:00
 ---
 📘 《从0到1：开启商业与未来的秘密》阅读笔记
